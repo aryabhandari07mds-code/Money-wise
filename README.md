@@ -42,6 +42,7 @@ npm run build
 - **Lucide React** — Interface icons
 - **Google Fonts** — `Plus Jakarta Sans` and `DM Sans`
 - **Browser `localStorage` API** — Client-side persistence (no external database or API keys)
+- **Googl AI Studio for building the app
 
 ## Privacy & Sample Data
 
