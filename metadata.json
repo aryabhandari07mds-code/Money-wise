@@ -1,0 +1,6 @@
+{
+  "name": "MoneyWise",
+  "description": "Pocket money and savings tracker that helps students log income and expenses, see spending by category, and reach dated savings goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
